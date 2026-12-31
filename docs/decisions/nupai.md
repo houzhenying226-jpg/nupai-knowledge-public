@@ -1,7 +1,7 @@
 # NuPai命名规范铁律
 
 > 类型：架构决策 | 项目：_global | 风险：L3 | 状态：草稿
-> 同步自 Feishu Bitable 表 A | 2026-12-31T23:00:45Z
+> 同步自 Feishu Bitable 表 A | 2026-12-31T23:30:21Z
 
 ## 摘要
 
