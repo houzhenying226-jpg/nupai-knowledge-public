@@ -1,7 +1,7 @@
 # deploy.yml 健康检查假通过 Bug
 
 > 类型：知识条目 | 项目：nupai-crm | 风险：L2 | 状态：草稿
-> 同步自 Feishu Bitable 表 A | 2027-01-01T20:30:50Z
+> 同步自 Feishu Bitable 表 A | 2027-01-01T21:00:53Z
 
 ## 摘要
 
