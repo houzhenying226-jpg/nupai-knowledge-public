@@ -1,10 +1,10 @@
 # openclaw 项目状态
-更新时间：2027-01-01T14:00:19Z
+更新时间：2027-01-02T14:01:04Z
 
 ## Cron 任务台账
 | 任务名 | 状态 | 最近日志 |
 |--------|------|----------|
-| feishu-wiki-sync | 正常 | 2027-01-01T13:30:35Z 同步 68 文件 |
+| feishu-wiki-sync | 正常 | 2027-01-02T13:30:30Z 同步 68 文件 |
 | task-pulse | 异常 | 2026-06-04T10:45:00Z ok=7 issues=1 | | I |
 | status-snapshot | 正常 | 2026-12-31T14:00:18Z STATUS.md 已更新 |
 | wiki-lint | 异常 | 2026-12-26T19:00:19Z gateway 失败: Command |
